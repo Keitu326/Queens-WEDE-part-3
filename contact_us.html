@@ -1,0 +1,80 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <Meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title> Contact Us |  Luvme Hair By Queen  </title>
+<style> 
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0;}
+    header { background: #1a1a1a; color: purple; padding: 1rem; text-align: center;}
+    nav a { color:white; margin: 0 1rem; text-decoration:none ;}
+.container { max-width : 600px; margin: 3rem auto; padding: 0 2rem;}
+.container h2 { text-align: center; margin-bottom: 2rem;}
+.container-info {background: #f4f4f4; padding: 1.5rem; margin-bottom: 2rem; text-align: center;}
+.container-info p { margin: 0.5rem 0;}
+input, textarea { width: 100% ; padding: 0.75rem; margin: 0.5rem 0 1rem 0; box-sizing: border-box; border: 1px solid #ddd;}
+.btn {background: black; color: white; padding: 0.75rem 1.5rem; border: none; cursor: pointer; width: 100%;}
+footer { background:#1a1a1a; color: white; text-align: center; padding: 1rem; margin-top: 3rem;}
+</style>
+</head>
+<body>
+
+    <header> 
+        <h1> Luvme Hair By Queen </h1>
+
+        <h3> Find Us </h3>
+<pre> 123 Barbara street,
+            Pretoria CBD,
+            0153
+
+        </pre>
+            <nav> 
+                <a href= "index.html"> home</a>
+                <a href="products and services.html"> Products</a>
+                <a href="about.html"> About Us </a>
+                <a href="contact.html"> Contact</a>
+                <a href="enquiries.html"> Enquiries</a>
+ </nav>
+ </header>
+        <div class="container"> 
+            <h2> Contact Us</h2>
+            <div class=" contact-info">
+                <h3> Get In Touch</h3>
+                <p><strong>WhatsApp:</strong> 082 123 4567</p>
+                <p><strong>Email:</strong>Shop.atLuvmeHairByQueen.co.za</p>
+                <p><strong>Hours:</strong> 24/07 All Day every Day</p>
+                <p><strong>Location:</strong> Nationwide</p>
+</div>
+        <form 
+        onsubmit="SubmitContract(event)">
+            <h3> Send us a message </h3>
+            <input type=" text" placeholder="Your name" required>
+            <input type=" email" placeholder="Your email " required>
+            <input type="tel" placeholder=" Your cell number">
+            <input type=" text" placeholder=" subject">
+            <textarea rows="5" placeholder= "How can we help?" required>
+            <button type="submit" class="btn">Send message</button> 
+                </form>
+                </div>
+
+                <footer> 
+                    <p>WhatsApp: 082 123 4567 | hello@atLuvmeHairByQueen.co.za</p>
+<p>&copy: 2026 atLuvmeHairByQueen. All rights reserved.</p>
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3593.6762013687044!2d28.18681687606696!3d-25.748219445559936!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1e9561eb88fde125%3A0xa6b2b426ca41034!2sRosebank%20College%20Pretoria%20Campus!5e0!3m2!1sen!2sza!4v1776424836141!5m2!1sen!2sza" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </footer>
+
+                <script> 
+                    function submitContact(event) {
+                        event.preventDefault();
+                        alert( 'Thanks for  contacting us!  We will get back to you within 24hours.');
+                        event.target.reset();
+                    }
+                    
+
+
+                </script>
+    
+
+
+
+</body>
+</html>
